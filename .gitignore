@@ -1,0 +1,29 @@
+# Raw data — too large for GitHub (~500 MB)
+data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Env / IDE
+.venv/
+.env/
+.vscode/
+.idea/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model checkpoints / temp
+*.pkl
+*.pickle
+*.joblib
+
+# Generated large CSVs / all prep output — regenerable locally, no upload
+prep_output/
